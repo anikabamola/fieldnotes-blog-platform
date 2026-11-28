@@ -1,0 +1,37 @@
+.modal:has(.profile-shell){width:min(940px,100%);padding:0;overflow:hidden}
+.profile-shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:520px;max-height:calc(100vh - 40px)}
+.profile-sidebar{background:#edf0e9;padding:30px 20px;display:flex;flex-direction:column}
+.profile-user{padding:4px 8px 23px;border-bottom:1px solid #d9ded5}
+.profile-user .author-avatar{width:40px;height:40px;font-size:12px;margin-bottom:12px}
+.profile-user strong{display:block;font-size:12px}
+.profile-user small{display:block;color:#85877f;font-size:9px;margin-top:4px;overflow-wrap:anywhere}
+.profile-nav{display:grid;gap:5px;margin-top:20px}
+.profile-nav button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:11px 10px;border:0;border-radius:4px;background:transparent;color:#666c63;text-align:left;font-size:10px}
+.profile-nav button:hover,.profile-nav button.selected{background:#fffefa;color:var(--green)}
+.profile-nav button.selected{font-weight:700}
+.profile-nav span{color:#96998f;font-size:9px}
+.profile-signout{margin-top:auto;padding:12px 10px 2px;border:0;background:transparent;color:#9b493c;text-align:left;font-size:10px}
+.profile-main{padding:34px 34px 25px;overflow:auto}
+.profile-main .eyebrow{font-size:8px}
+.profile-main h2{margin:8px 0 5px;font-family:var(--serif);font-size:30px;font-weight:500;letter-spacing:-.6px}
+.profile-description{margin:0 0 20px;color:#85877f;font-size:10px;line-height:1.7}
+.library-list{display:grid;gap:10px}
+.library-item{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:13px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:4px;background:#fffefa}
+.library-cover{width:86px;height:72px;object-fit:cover;border-radius:3px}
+.library-copy{min-width:0}
+.library-meta{font-size:8px;color:var(--green);font-weight:700;letter-spacing:.4px}
+.library-title{display:block;margin:5px 0;border:0;background:transparent;padding:0;text-align:left;font-family:var(--serif);font-size:15px;line-height:1.3;color:var(--ink)}
+.library-title:hover{color:var(--green)}
+.library-excerpt{margin:0;color:#85877f;font-size:9px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.library-actions{display:grid;gap:5px;justify-items:stretch}
+.library-actions button{border:1px solid var(--line);background:transparent;border-radius:3px;padding:6px 8px;color:#696c63;font-size:8px;white-space:nowrap}
+.library-actions button:hover{border-color:var(--green);color:var(--green)}
+.library-empty{padding:38px 16px;text-align:center;border:1px dashed #d7d9ce;border-radius:4px;color:#85877f;font-size:10px;line-height:1.7}
+.library-empty strong{display:block;margin-bottom:5px;color:var(--ink);font-family:var(--serif);font-size:19px;font-weight:500}
+.story-tools{display:flex;gap:6px;margin-top:10px}
+.collection-button{border:1px solid #e3e3db;border-radius:3px;background:transparent;padding:6px 8px;color:#76796f;font-size:8px}
+.collection-button:hover{border-color:#9cac9e;color:var(--green)}
+.collection-button.is-saved{background:#edf2ed;border-color:#d5e1d5;color:var(--green);font-weight:700}
+.article-collections{display:flex;gap:8px;margin:18px 0}
+.article-collections .collection-button{padding:8px 10px;font-size:9px}
+@media(max-width:600px){.modal:has(.profile-shell){padding:0}.profile-shell{grid-template-columns:1fr;max-height:calc(100vh - 24px);overflow:auto}.profile-sidebar{padding:19px 18px 12px}.profile-user{display:none}.profile-nav{grid-template-columns:repeat(3,1fr);gap:4px;margin:0}.profile-nav button{display:block;text-align:center;padding:9px 5px;font-size:9px}.profile-nav button span{display:block;margin-top:3px}.profile-signout{position:absolute;right:45px;top:10px;padding:5px 0;font-size:9px}.profile-main{padding:20px 17px}.profile-main h2{font-size:26px}.library-item{grid-template-columns:65px minmax(0,1fr);gap:10px}.library-cover{width:65px;height:65px}.library-actions{grid-column:2;display:flex;flex-wrap:wrap}.library-actions button{font-size:8px}.story-tools{flex-wrap:wrap}}

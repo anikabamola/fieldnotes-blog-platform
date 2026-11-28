@@ -1,0 +1,8 @@
+{
+  "name": "fieldnotes-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A thoughtful home for stories, ideas, and the people behind them.",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=22.13" }
+}
